@@ -143,3 +143,10 @@ AI-Prompt-Library/
 ├── case-studies/
 └── README.md
 ```
+
+
+## Author
+
+**Anna Ziółkowska** – Content Marketing & AI Specialist, Warsaw. 9+ years in brand communication, coordinating agencies, creators and partners, and bringing AI into content workflows.
+
+[Portfolio](https://anna-content-ai.github.io/anna-content-ai/en/) · [LinkedIn](https://www.linkedin.com/in/anna-ziolkowska-ai) · [GitHub profile](https://github.com/anna-content-ai)
